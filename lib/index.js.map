@@ -1,0 +1,1 @@
+{"version":3,"file":"index.js","names":[],"sources":["../src/index.ts"],"sourcesContent":["import type { Context } from '@deepseek-ai/cordis'\n\nexport const name = 'dsh-preset-description-tooltip'\n\n/** The plugin's behavior is entirely browser-side. */\nexport function apply(_ctx: Context): void {}\n"],"mappings":";AAEA,MAAa,OAAO;;AAGpB,SAAgB,MAAM,MAAqB,CAAC"}
